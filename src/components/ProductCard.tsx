@@ -53,17 +53,17 @@ export function ProductCard({ product }: ProductCardProps) {
         {/* Badges */}
         <div className="pointer-events-none absolute top-2 left-2 sm:top-3 sm:left-3 flex flex-col gap-1">
           {hasDiscount && product.discountPercent && (
-            <span className="bg-[#B89352] px-2 py-0.5 sm:px-2.5 sm:py-1 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.14em] text-[#1C1917]">
+            <span className="rounded-full bg-[#D97757] px-2.5 py-0.5 sm:py-1 text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.12em] text-white">
               -{product.discountPercent}%
             </span>
           )}
           {product.isBestseller && (
-            <span className="bg-[#1C1917]/90 px-2 py-0.5 sm:px-2.5 sm:py-1 text-[8.5px] sm:text-[10px] font-medium uppercase tracking-[0.16em] text-[#E5D2AE]">
+            <span className="rounded-full bg-[#173B34]/92 px-2.5 py-0.5 sm:py-1 text-[8.5px] sm:text-[10px] font-medium uppercase tracking-[0.14em] text-[#F4E3D7]">
               Best
             </span>
           )}
           {product.isSet && !hasDiscount && (
-            <span className="bg-[#F3ECE1]/95 px-2 py-0.5 text-[8.5px] sm:text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1C1917]">
+            <span className="rounded-full bg-[#F4E3D7] px-2.5 py-0.5 text-[8.5px] sm:text-[10px] font-semibold uppercase tracking-[0.12em] text-[#173B34]">
               Set
             </span>
           )}
@@ -98,7 +98,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <button
             type="button"
             onClick={() => addToCart(product.id, 1, product.options[0]?.values[0], true)}
-            className="flex w-full items-center justify-center gap-2 bg-[#1C1917]/95 py-3 text-[11px] font-medium uppercase tracking-[0.2em] text-[#E5D2AE] transition-colors hover:bg-[#B89352] hover:text-[#1C1917]"
+            className="flex w-full items-center justify-center gap-2 bg-[#173B34]/95 py-3 text-[11px] font-medium uppercase tracking-[0.2em] text-[#FDFBF8] transition-colors hover:bg-[#D97757]"
           >
             <ShoppingBag className="h-3.5 w-3.5" />
             Сагсанд нэмэх
@@ -136,7 +136,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <button
             type="button"
             onClick={() => addToCart(product.id, 1, product.options[0]?.values[0], true)}
-            className="mt-2.5 flex w-full items-center justify-center gap-1.5 bg-[#1C1917] py-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#E5D2AE] active:bg-[#B89352] active:text-[#1C1917] sm:hidden"
+            className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-full bg-[#173B34] py-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#FDFBF8] active:bg-[#D97757] sm:hidden"
           >
             <ShoppingBag className="h-3 w-3 shrink-0" />
             <span>Сагсанд</span>

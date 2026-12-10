@@ -33,15 +33,19 @@ export default function HomePage() {
   const newArrivals = getNewArrivals(4);
 
   const heroProducts = [
-    sets[0] || saleProducts[0],
-    newArrivals[0],
-    newArrivals[1],
+    newArrivals[0] || saleProducts[0],
+    sets[0] || saleProducts[1],
+    sets.find((p) => p.brandSlug === "tovegan") || newArrivals[1] || saleProducts[2],
   ].filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <div>
-      {/* 1. Radiant Seoul Luxury Hero */}
-      <HeroSection featuredProducts={heroProducts} />
+      {/* 1. Fresh Sunlit Seoul Arch Hero */}
+      <HeroSection
+        featuredProducts={heroProducts}
+        banners={catalog.banners}
+        categories={categories}
+      />
 
       {/* 2. Shop by 9 Official Categories */}
       <section className="bg-[#FBF9F5] py-12 sm:py-20">
@@ -216,13 +220,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. Obsidian Editorial Band — Certified Korean Origin & GEM Mall Flagship */}
-      <section className="bg-[#1C1917] py-14 sm:py-24 text-[#FBF9F5]">
+      {/* 7. Botanical Emerald Editorial Band — Certified Korean Origin & GEM Mall Flagship */}
+      <section className="bg-[#173B34] py-14 sm:py-24 text-[#FDFBF8]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 sm:gap-12 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-6">
-              <div className="border border-[#B89352]/45 p-2 sm:p-3 bg-[#2B2623]/60">
-                <div className="aspect-[4/3] overflow-hidden">
+              <div className="rounded-3xl border border-[#F4E3D7]/30 p-2 sm:p-3 bg-[#225148]/50">
+                <div className="aspect-[4/3] overflow-hidden rounded-2xl">
                   <img
                     src="/images/editorial/seoul-botanical-gold.jpg"
                     alt="БНСУ-ын албан ёсны гоо сайхны бүтээгдэхүүн"
@@ -233,30 +237,30 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6 space-y-5">
-              <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-[#B89352]">
+              <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-[#F4E3D7]">
                 Golden Beauty Flagship · Ulaanbaatar
               </p>
               <h2 className="font-serif text-3xl sm:text-5xl font-medium leading-[1.08]">
                 БНСУ-ын баталгаатай чанарыг таны арьсанд.
               </h2>
-              <p className="text-sm sm:text-base leading-relaxed text-[#FBF9F5]/80">
+              <p className="text-sm sm:text-base leading-relaxed text-[#FDFBF8]/80">
                 {catalog.shop.description}. Бид Улаанбаатар хотод GEM MALL 2-р давхарт 211 тоотод
                 салбар дэлгүүртэйгээр үйл ажиллагаа явуулж, бүх бүтээгдэхүүнээ албан ёсны эрхтэйгээр
                 хүргэж байна.
               </p>
 
-              <div className="grid grid-cols-2 gap-3 pt-2 border-t border-[#B89352]/30">
-                <div className="border border-[#B89352]/30 bg-[#2B2623]/60 p-4">
-                  <MapPin className="h-4 w-4 text-[#B89352]" />
-                  <p className="mt-2 font-serif text-base text-[#E5D2AE]">GEM MALL 2F #211</p>
-                  <p className="mt-1 text-[11px] text-[#FBF9F5]/75">
+              <div className="grid grid-cols-2 gap-3 pt-2 border-t border-[#F4E3D7]/25">
+                <div className="rounded-2xl border border-[#F4E3D7]/25 bg-[#225148]/60 p-4">
+                  <MapPin className="h-4 w-4 text-[#F4E3D7]" />
+                  <p className="mt-2 font-serif text-base text-[#F4E3D7]">GEM MALL 2F #211</p>
+                  <p className="mt-1 text-[11px] text-[#FDFBF8]/80">
                     25 эмийн сангийн хойд талд
                   </p>
                 </div>
-                <div className="border border-[#B89352]/30 bg-[#2B2623]/60 p-4">
-                  <Truck className="h-4 w-4 text-[#B89352]" />
-                  <p className="mt-2 font-serif text-base text-[#E5D2AE]">24–48 цагт хүргэлт</p>
-                  <p className="mt-1 text-[11px] text-[#FBF9F5]/75">
+                <div className="rounded-2xl border border-[#F4E3D7]/25 bg-[#225148]/60 p-4">
+                  <Truck className="h-4 w-4 text-[#F4E3D7]" />
+                  <p className="mt-2 font-serif text-base text-[#F4E3D7]">24–48 цагт хүргэлт</p>
+                  <p className="mt-1 text-[11px] text-[#FDFBF8]/80">
                     Улаанбаатар болон орон нутаг 6,000₮
                   </p>
                 </div>
@@ -267,7 +271,7 @@ export default function HomePage() {
                   href={catalog.shop.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#B89352] px-5 py-3 text-xs font-bold uppercase tracking-[0.16em] text-[#1C1917] hover:bg-[#E5D2AE]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#D97757] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-white hover:bg-[#C89B3C]"
                 >
                   <Instagram className="h-4 w-4" />
                   @goldenbeauty.mn
@@ -276,7 +280,7 @@ export default function HomePage() {
                   href={catalog.shop.facebookUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-[#B89352]/60 px-5 py-3 text-xs font-medium uppercase tracking-[0.16em] text-[#E5D2AE] hover:bg-[#B89352]/15"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#F4E3D7]/55 px-5 py-3 text-xs font-medium uppercase tracking-[0.14em] text-[#F4E3D7] hover:bg-[#F4E3D7]/15"
                 >
                   <Facebook className="h-4 w-4" />
                   Goldenshop.mn

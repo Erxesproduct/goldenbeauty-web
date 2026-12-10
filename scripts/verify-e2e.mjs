@@ -33,7 +33,7 @@ async function run() {
     console.log("✓ Production server booted on", BASE);
 
     const routes = [
-      { path: "/", mustInclude: ["SEOUL LUXURY,", "GEM MALL", "80114014"] },
+      { path: "/", mustInclude: ["GLOW LIKE SEOUL.", "GEM MALL", "80114014"] },
       { path: "/shop", mustInclude: ["BOM", "TOVEGAN"] },
       { path: "/brands", mustInclude: ["BOM COSMETICS", "DEARGLAM", "2AN"] },
       { path: "/journal", mustInclude: ["Golden Beauty"] },

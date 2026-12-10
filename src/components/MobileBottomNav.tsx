@@ -35,7 +35,7 @@ export function MobileBottomNav() {
               match ? "text-[#1C1917]" : "text-[#7A6A58] hover:text-[#1C1917]"
             }`}
           >
-            {match && <span className="absolute top-0 inset-x-4 h-[2px] bg-[#B89352]" />}
+            {match && <span className="absolute top-0 inset-x-4 h-[2px] bg-[#D97757]" />}
             <Icon className="h-[18px] w-[18px]" strokeWidth={match ? 2 : 1.6} />
             <span className="text-[10px] font-medium tracking-wide">{label}</span>
           </Link>
@@ -49,7 +49,7 @@ export function MobileBottomNav() {
           <span className="relative">
             <ShoppingBag className="h-[18px] w-[18px]" strokeWidth={1.7} />
             {hydrated && cartCount > 0 && (
-              <span className="absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center bg-[#B89352] px-1 text-[9px] font-bold text-[#1C1917]">
+              <span className="absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#D97757] px-1 text-[9px] font-bold text-white">
                 {cartCount}
               </span>
             )}

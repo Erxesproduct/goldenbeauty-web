@@ -18,7 +18,7 @@ export function SkinConcernBrowser() {
   if (concerns.length === 0) return null;
 
   return (
-    <section className="bg-[#F3ECE1]/65 py-14 sm:py-24 border-y border-[#E6D9CC]">
+    <section className="bg-[#F4E3D7]/35 py-14 sm:py-24 border-y border-[#E8DDD4]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
@@ -46,10 +46,10 @@ export function SkinConcernBrowser() {
                 key={concern.id}
                 type="button"
                 onClick={() => setActiveId(concern.id)}
-                className={`shrink-0 border px-4 py-2.5 text-xs font-medium transition-all ${
+                className={`shrink-0 rounded-full border px-4 py-2.5 text-xs font-medium transition-all ${
                   active
-                    ? "border-[#1C1917] bg-[#1C1917] text-[#E5D2AE]"
-                    : "border-[#E6D9CC] bg-white text-[#1C1917] hover:border-[#B89352]"
+                    ? "border-[#173B34] bg-[#173B34] text-[#FDFBF8]"
+                    : "border-[#E8DDD4] bg-white text-[#173B34] hover:border-[#173B34]"
                 }`}
               >
                 {concern.name}

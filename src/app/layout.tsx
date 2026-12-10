@@ -28,7 +28,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#1C1917",
+  themeColor: "#173B34",
 };
 
 export const metadata: Metadata = {
@@ -55,7 +55,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="mn" className={`${playfair.variable} ${manrope.variable}`}>
-      <body className="min-h-[100dvh] flex flex-col bg-[#FBF9F5] text-[#1C1917] antialiased">
+      <body className="min-h-[100dvh] flex flex-col bg-[#FDFBF8] text-[#162420] antialiased">
         <StoreProvider>
           <Header />
           <main className="flex-1">{children}</main>

@@ -96,22 +96,22 @@ export function Header() {
 
   return (
     <>
-      {/* Obsidian Top Bar */}
-      <div className="bg-[#1C1917] text-[#FBF9F5] border-b border-[#B89352]/30">
+      {/* Botanical Emerald Top Bar */}
+      <div className="bg-[#173B34] text-[#FDFBF8] border-b border-[#C89B3C]/30">
         <div className="mx-auto flex max-w-7xl items-center justify-center md:justify-between px-4 py-2 text-[10px] sm:text-[11px] tracking-[0.14em] sm:px-6 lg:px-8">
-          <span className="truncate text-[#E5D2AE] text-center md:text-left">
-            БНСУ-ын албан ёсны гоо сайхан · GEM MALL 2F #211
+          <span className="truncate text-[#F4E3D7] text-center md:text-left">
+            🇰🇷 БНСУ-ын албан ёсны гоо сайхан · GEM MALL 2F #211
           </span>
-          <div className="hidden md:flex items-center gap-5 text-[#FBF9F5]/80 shrink-0">
-            <Link href="/delivery" className="hover:text-[#E5D2AE] transition-colors">
+          <div className="hidden md:flex items-center gap-5 text-[#FDFBF8]/85 shrink-0">
+            <Link href="/delivery" className="hover:text-[#F4E3D7] transition-colors">
               Хүргэлт 6,000₮ (24–48 цаг)
             </Link>
-            <span className="text-[#B89352]/40">|</span>
-            <Link href="/orders" className="hover:text-[#E5D2AE] transition-colors">
+            <span className="text-[#C89B3C]/50">|</span>
+            <Link href="/orders" className="hover:text-[#F4E3D7] transition-colors">
               Захиалга шалгах
             </Link>
-            <span className="text-[#B89352]/40">|</span>
-            <a href="tel:80114014" className="text-[#E5D2AE] hover:underline">
+            <span className="text-[#C89B3C]/50">|</span>
+            <a href="tel:80114014" className="text-[#F4E3D7] font-semibold hover:underline">
               8011-4014
             </a>
           </div>
@@ -123,8 +123,8 @@ export function Header() {
         onMouseLeave={() => setActiveMega(null)}
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
           scrolled
-            ? "bg-[#FBF9F5]/95 backdrop-blur-md border-b border-[#E6D9CC] shadow-[0_8px_28px_-18px_rgba(28,25,23,0.25)]"
-            : "bg-[#FBF9F5] border-b border-[#E6D9CC]/80"
+            ? "bg-[#FDFBF8]/96 backdrop-blur-md border-b border-[#E8DDD4] shadow-[0_8px_28px_-18px_rgba(23,59,52,0.18)]"
+            : "bg-[#FDFBF8] border-b border-[#E8DDD4]/80"
         }`}
       >
         <div className="mx-auto grid h-16 sm:h-20 max-w-7xl grid-cols-[1fr_auto_1fr] lg:flex items-center justify-between px-3 sm:px-6 lg:px-8">
@@ -154,8 +154,8 @@ export function Header() {
             className="flex flex-col items-center lg:items-start group justify-self-center"
             aria-label="Golden Beauty Store Нүүр"
           >
-            <span className="font-serif text-[19px] sm:text-[24px] font-semibold tracking-[0.16em] sm:tracking-[0.2em] text-[#1C1917] transition-colors group-hover:text-[#B89352] whitespace-nowrap">
-              GOLDEN <span className="text-[#B89352] font-normal italic">BEAUTY</span>
+            <span className="font-serif text-[19px] sm:text-[24px] font-semibold tracking-[0.16em] sm:tracking-[0.2em] text-[#173B34] transition-colors group-hover:text-[#D97757] whitespace-nowrap">
+              GOLDEN <span className="text-[#C89B3C] font-normal italic">BEAUTY</span>
             </span>
             <span className="text-[7.5px] sm:text-[8.5px] uppercase tracking-[0.28em] text-[#7A6A58] -mt-0.5">
               Authorized K-Beauty Boutique
@@ -239,7 +239,7 @@ export function Header() {
             >
               <ShoppingBag className="h-[18px] w-[18px]" strokeWidth={1.6} />
               {hydrated && cartCount > 0 && (
-                <span className="absolute top-1.5 right-1 flex h-4 min-w-4 items-center justify-center bg-[#1C1917] px-1 text-[9px] font-semibold text-[#E5D2AE]">
+                <span className="absolute top-1.5 right-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#173B34] px-1 text-[9px] font-semibold text-[#F4E3D7]">
                   {cartCount}
                 </span>
               )}
@@ -299,8 +299,8 @@ export function Header() {
               </div>
 
               <div className="col-span-4 border-l border-[#E6D9CC] pl-8">
-                <div className="bg-[#1C1917] p-6 text-[#FBF9F5]">
-                  <p className="text-[10px] uppercase tracking-[0.26em] text-[#E5D2AE]">
+                <div className="rounded-2xl bg-[#173B34] p-6 text-[#FDFBF8]">
+                  <p className="text-[10px] uppercase tracking-[0.26em] text-[#F4E3D7]">
                     Seoul Flagship Sets
                   </p>
                   <h3 className="mt-2 font-serif text-2xl font-medium">
@@ -563,8 +563,8 @@ export function Header() {
               </div>
             </div>
 
-            <div className="bg-[#1C1917] px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] text-[11px] text-[#FBF9F5]/85">
-              <p className="text-[#E5D2AE] uppercase tracking-[0.2em]">GEM MALL 2F #211</p>
+            <div className="bg-[#173B34] px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] text-[11px] text-[#FDFBF8]/85">
+              <p className="text-[#F4E3D7] uppercase tracking-[0.2em]">GEM MALL 2F #211</p>
               <p className="mt-1">
                 Утас: <a href="tel:80114014" className="underline">8011-4014</a> · Хүргэлт 6,000₮
               </p>

@@ -7,7 +7,7 @@ export function Footer() {
   const { shop, categories, brands } = catalog;
 
   return (
-    <footer className="bg-[#1C1917] text-[#FBF9F5] border-t border-[#B89352]/35 pb-20 lg:pb-0">
+    <footer className="bg-[#173B34] text-[#FDFBF8] border-t border-[#C89B3C]/35 pb-20 lg:pb-0">
       <div className="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:pt-16 sm:pb-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-12 lg:gap-10">
           {/* Brand Column */}
@@ -15,9 +15,9 @@ export function Footer() {
             <div>
               <Link
                 href="/"
-                className="font-serif text-2xl sm:text-3xl font-semibold tracking-[0.18em] text-[#FBF9F5]"
+                className="font-serif text-2xl sm:text-3xl font-semibold tracking-[0.18em] text-[#FDFBF8]"
               >
-                GOLDEN <span className="text-[#B89352] italic font-normal">BEAUTY</span>
+                GOLDEN <span className="text-[#F4E3D7] italic font-normal">BEAUTY</span>
               </Link>
               <p className="mt-1 text-[10px] uppercase tracking-[0.26em] text-[#E5D2AE]">
                 Seoul Luxury, Curated in Gold.

@@ -15,7 +15,7 @@ export default function WishlistPage() {
 
   return (
     <div className="bg-[#FBF9F5] min-h-[70vh]">
-      <section className="bg-[#1C1917] py-12 text-[#FBF9F5] border-b border-[#B89352]/35">
+      <section className="bg-[#173B34] py-12 text-[#FDFBF8] border-b border-[#C89B3C]/35">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#E5D2AE]">
             Saved Items
